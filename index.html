@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GreenMarket - La fraîcheur au quotidien</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#accueil">Aller au contenu</a>
+
+    <header class="site-header" role="banner">
+      <div class="header-inner">
+        <div class="header-left">
+          <button
+            class="hamburger"
+            type="button"
+            aria-label="Ouvrir le menu"
+            aria-expanded="false"
+            data-hamburger
+          >
+            <span class="hamburger-line" aria-hidden="true"></span>
+            <span class="hamburger-line" aria-hidden="true"></span>
+            <span class="hamburger-line" aria-hidden="true"></span>
+          </button>
+
+          <a class="brand" href="#accueil" aria-label="GreenMarket - Accueil">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="brand-name">GreenMarket</span>
+          </a>
+        </div>
+
+        <nav class="nav-links" aria-label="Navigation principale">
+          <a href="#accueil">Accueil</a>
+          <a href="#produits">Produits</a>
+          <a href="#promotions">Promotions</a>
+          <a href="#services">Services</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+
+      <div class="drawer-backdrop" data-drawer-backdrop></div>
+      <aside class="drawer" data-drawer aria-hidden="true" aria-label="Menu mobile">
+        <div class="drawer-top">
+          <div class="drawer-brand">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="brand-name">GreenMarket</span>
+          </div>
+          <button class="drawer-close" type="button" aria-label="Fermer le menu" data-drawer-close>
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+
+        <nav class="drawer-nav" aria-label="Liens du menu mobile">
+          <a href="#accueil">Accueil</a>
+          <a href="#produits">Produits</a>
+          <a href="#promotions">Promotions</a>
+          <a href="#services">Services</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="drawer-cta">
+          <p>Profitez de nos offres vertes dès aujourd'hui.</p>
+          <a class="btn btn-primary btn-block" href="#promotions">Voir les promotions</a>
+        </div>
+      </aside>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="accueil">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <p class="hero-badge">Supermarché fictif - GreenMarket</p>
+            <h1>La fraîcheur au quotidien</h1>
+            <p class="hero-lead">
+              Une sélection de produits frais et bio, des offres qui reviennent souvent et un service
+              pensé pour votre rythme.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#produits">Découvrir nos rayons</a>
+              <a class="btn btn-ghost" href="#services">Nos engagements</a>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-hidden="true">
+            <div class="hero-shapes">
+              <div class="shape shape-leaf"></div>
+              <div class="shape shape-orbit"></div>
+              <div class="shape shape-basket"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="produits">
+        <div class="container">
+          <div class="section-head">
+            <h2>Produits & services</h2>
+            <p>Des rayons clairs, des produits choisis, et des cartes qui donnent le ton.</p>
+          </div>
+
+          <div class="grid grid-cards">
+            <article class="card">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M38 10C26 14 18 26 20 38C22 50 34 58 46 54C54 51 60 44 60 36C60 24 50 14 38 10Z"
+                    fill="currentColor"
+                    opacity="0.18"
+                  />
+                  <path
+                    d="M46 14C34 18 25 29 26 41C27 53 39 59 49 55C58 51 62 43 60 35C58 26 54 18 46 14Z"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M33 42C38 34 46 26 54 21"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M39 48C34 46 29 42 27 37"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <h3>Fruits & Légumes</h3>
+              <p>Des récoltes régulières et une sélection colorée au fil des saisons.</p>
+            </article>
+
+            <article class="card">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M14 28C18 20 26 14 36 14C46 14 54 20 58 28"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M20 30C24 25 29 22 36 22C43 22 48 25 52 30"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    opacity="0.6"
+                  />
+                  <path
+                    d="M22 46C25 38 31 34 36 34C41 34 47 38 50 46C45 52 40 54 36 54C32 54 27 52 22 46Z"
+                    fill="currentColor"
+                    opacity="0.18"
+                  />
+                  <path
+                    d="M22 46C25 38 31 34 36 34C41 34 47 38 50 46C45 52 40 54 36 54C32 54 27 52 22 46Z"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M34 34V18"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M29 22L34 18L39 22"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <h3>Boucherie</h3>
+              <p>Une viande de qualité, présentée avec soin et transparence.</p>
+            </article>
+
+            <article class="card">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M18 26C18 20 23 15 29 15H47C53 15 58 20 58 26V46C58 52 53 57 47 57H29C23 57 18 52 18 46V26Z"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M6 24C6 18 11 13 17 13H29"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M24 28H52"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    opacity="0.7"
+                  />
+                  <path
+                    d="M28 36H48"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    opacity="0.7"
+                  />
+                  <path
+                    d="M24 44H40"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    opacity="0.7"
+                  />
+                </svg>
+              </div>
+              <h3>Épicerie</h3>
+              <p>Le plein de saveurs : essentiels, spécialités et indispensables du quotidien.</p>
+            </article>
+
+            <article class="card">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M32 10C22 14 14 24 14 35C14 46 22 56 32 58C42 56 50 46 50 35C50 24 42 14 32 10Z"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M32 18C30 26 28 30 22 34"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M32 18C34 26 36 30 42 34"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M32 40V54"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M24 48C27 46 30 45 32 45C34 45 37 46 40 48"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    opacity="0.7"
+                  />
+                </svg>
+              </div>
+              <h3>Produits Bio</h3>
+              <p>Des alternatives plus respectueuses, sélectionnées pour la qualité.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section promotions" id="promotions">
+        <div class="container">
+          <div class="section-head">
+            <h2>Promotions</h2>
+            <p>Une sélection d’offres spéciales qui change régulièrement.</p>
+          </div>
+
+          <div class="slider" data-slider>
+            <div class="slider-track" data-slider-track>
+              <div class="slide" data-slide>
+                <div class="slide-bg slide-bg-1" aria-hidden="true"></div>
+                <div class="slide-content">
+                  <p class="slide-kicker">Offre de la semaine</p>
+                  <h3>Pack “Semaine Verte”</h3>
+                  <p>Fruits, légumes et produits bio : jusqu’à -25%.</p>
+                  <a class="btn btn-primary" href="#contact">Je profite</a>
+                </div>
+              </div>
+
+              <div class="slide" data-slide>
+                <div class="slide-bg slide-bg-2" aria-hidden="true"></div>
+                <div class="slide-content">
+                  <p class="slide-kicker">Bio & délicieux</p>
+                  <h3>Réduction Bio -20%</h3>
+                  <p>Sur une sélection de produits certifiés.</p>
+                  <a class="btn btn-ghost" href="#produits">Voir la sélection</a>
+                </div>
+              </div>
+
+              <div class="slide" data-slide>
+                <div class="slide-bg slide-bg-3" aria-hidden="true"></div>
+                <div class="slide-content">
+                  <p class="slide-kicker">Service client</p>
+                  <h3>Livraison offerte</h3>
+                  <p>Dès 50€ d’achats en ligne (offre fictive).</p>
+                  <a class="btn btn-primary" href="#contact">Commander</a>
+                </div>
+              </div>
+
+              <div class="slide" data-slide>
+                <div class="slide-bg slide-bg-4" aria-hidden="true"></div>
+                <div class="slide-content">
+                  <p class="slide-kicker">Boucherie</p>
+                  <h3>-15% sur la sélection</h3>
+                  <p>Une offre gourmande, pensée pour vos repas.</p>
+                  <a class="btn btn-ghost" href="#services">Découvrir</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="slider-controls">
+              <button class="slider-btn" type="button" aria-label="Offre précédente" data-slider-prev>
+                &#x2039;
+              </button>
+
+              <div class="slider-dots" data-slider-dots aria-label="Pagination des offres"></div>
+
+              <button class="slider-btn" type="button" aria-label="Offre suivante" data-slider-next>
+                &#x203A;
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="services">
+        <div class="container">
+          <div class="section-head">
+            <h2>Nos engagements</h2>
+            <p>Trois promesses simples : du goût, de la confiance, et un prix clair.</p>
+          </div>
+
+          <div class="grid grid-engagements">
+            <article class="engagement">
+              <div class="engagement-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M32 10C22 18 16 27 16 36C16 47 25 54 32 54C39 54 48 47 48 36C48 27 42 18 32 10Z"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M24 36C28 32 31 29 32 24C33 29 36 32 40 36"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M26 44C29 42 31 41 32 41C33 41 35 42 38 44"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    opacity="0.7"
+                  />
+                </svg>
+              </div>
+              <h3>Fraîcheur</h3>
+              <p>Des arrivages réguliers, une mise en rayon soignée et des produits au bon moment.</p>
+            </article>
+
+            <article class="engagement">
+              <div class="engagement-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M32 8L48 16V30C48 42 40 52 32 56C24 52 16 42 16 30V16L32 8Z"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M25 31L30 36L39 27"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <h3>Qualité</h3>
+              <p>Des sélections exigeantes pour vous offrir le meilleur, sans compromis.</p>
+            </article>
+
+            <article class="engagement">
+              <div class="engagement-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M14 42L30 26L40 36L26 50H14V42Z"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M26 50L22 46"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M36 24L42 18H50V26L44 32"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M36 24L28 16"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    opacity="0.7"
+                  />
+                </svg>
+              </div>
+              <h3>Prix compétitifs</h3>
+              <p>Des tarifs clairs et des promotions régulières pour faire vos meilleurs choix.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="container">
+          <div class="section-head">
+            <h2>Contact</h2>
+            <p>Une question ? Écrivez-nous. (Formulaire fictif)</p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-card">
+              <form class="form" action="#" method="post">
+                <label class="field">
+                  <span>Nom</span>
+                  <input type="text" name="name" autocomplete="name" placeholder="Votre nom" required />
+                </label>
+
+                <label class="field">
+                  <span>Email</span>
+                  <input
+                    type="email"
+                    name="email"
+                    autocomplete="email"
+                    placeholder="vous@exemple.com"
+                    required
+                  />
+                </label>
+
+                <label class="field">
+                  <span>Message</span>
+                  <textarea name="message" rows="5" placeholder="Votre message" required></textarea>
+                </label>
+
+                <button class="btn btn-primary" type="submit">Envoyer</button>
+              </form>
+            </div>
+
+            <div class="contact-side">
+              <div class="contact-info">
+                <h3>GreenMarket</h3>
+                <p>Adresse fictive : 12 Avenue des Jardins, Rabat</p>
+                <p>Téléphone : +212 6 00 00 00 00</p>
+                <p>Email : contact@greenmarket.example</p>
+              </div>
+
+              <div class="contact-bullets">
+                <div class="mini">
+                  <span class="mini-dot" aria-hidden="true"></span>
+                  <p>Réponses rapides</p>
+                </div>
+                <div class="mini">
+                  <span class="mini-dot" aria-hidden="true"></span>
+                  <p>Conseils sur les rayons</p>
+                </div>
+                <div class="mini">
+                  <span class="mini-dot" aria-hidden="true"></span>
+                  <p>Promos mises à jour</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a class="brand brand-sm" href="#accueil" aria-label="GreenMarket - Accueil">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="brand-name">GreenMarket</span>
+          </a>
+          <p class="footer-copy">Frais, bio et gourmands. Un supermarché fictif pour un exercice de design.</p>
+        </div>
+
+        <div class="footer-links">
+          <h3>Mentions</h3>
+          <a href="#contact">Mentions légales</a>
+          <a href="#contact">Politique de confidentialité</a>
+          <a href="#contact">Cookies</a>
+        </div>
+
+        <div class="footer-social">
+          <h3>Réseaux</h3>
+          <div class="social-row">
+            <a href="#" aria-label="Instagram">Instagram</a>
+            <a href="#" aria-label="Facebook">Facebook</a>
+            <a href="#" aria-label="X">X</a>
+          </div>
+          <p class="footer-small">Contact : contact@greenmarket.example</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom container">
+        <p>© <span id="year"></span> GreenMarket. Tous droits réservés.</p>
+      </div>
+    </footer>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
+
